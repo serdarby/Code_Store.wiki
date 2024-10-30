@@ -1,9 +1,9 @@
-#!/bin/bash
+`#!/bin/bash
 apt-get update
 #Timezone ve Ntp saati ayarla
 sudo timedatectl set-timezone Europe/Istanbul
 sudo timedatectl set-ntp on
-
+`
 #curl ve wget yükle
 sudo apt-get install curl
 sudo apt-get install curl
